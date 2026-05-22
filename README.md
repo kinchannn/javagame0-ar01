@@ -57,6 +57,9 @@ C:\Java\javafx-sdk-25.0.1\lib
 パスの書き換えが完了したら、コマンドプロンプト（またはターミナル）を開き、
 対象のフォルダ（ディレクトリ）に移動して以下の順番でバッチファイルを実行してください。
 
+フォルダ内に置いてある Command Prompt を開くと、
+そのまま利用可能です。
+
 ### ステップ 1：環境のセットアップ
 ```cmd
 sta.bat
@@ -132,6 +135,8 @@ Running them as-is will result in errors such as "Path not found." Therefore, yo
 ## 🛠️ Compilation and Execution Steps
 
 Once the path has been updated, open the Command Prompt (or Terminal), navigate to the target folder (directory), and execute the batch files in the following order:
+
+Opening the Command Prompt located in the folder will allow you to use it immediately.
 
 ### Step 1: Environment Setup
 ```cmd
